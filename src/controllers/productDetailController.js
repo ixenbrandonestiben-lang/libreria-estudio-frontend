@@ -10,7 +10,7 @@ export async function initProductDetailController() {
 
   const params = new URLSearchParams(window.location.search);
   const rawId = params.get('id');
-  const id = rawId || 'prod-101';
+  const id = rawId || 'real-cua-norma-360';
   let res = await productService.getProductById(id);
   if ((!res.success || !res.data) && !rawId) {
     const listRes = await productService.getProducts({ limit: 1, page: 1 });
