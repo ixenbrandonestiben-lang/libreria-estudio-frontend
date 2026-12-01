@@ -12,6 +12,8 @@ logs/
 npm-debug.log*
 tmp/
 temp/
+playwright-report/
+test-results/
 
 # Sistema operativo y editores
 .DS_Store
