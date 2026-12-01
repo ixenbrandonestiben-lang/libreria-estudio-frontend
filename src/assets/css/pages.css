@@ -85,9 +85,10 @@
 /* Cotizador de Listas */
 .list-summary-bar {
   position: sticky;
-  bottom: 0;
+  bottom: var(--space-3);
+  z-index: 20;
   background-color: var(--color-surface);
-  border-top: 1px solid var(--color-border);
+  border: 1px solid var(--color-border);
   padding: var(--space-4);
   margin-top: var(--space-6);
   display: flex;
@@ -97,6 +98,28 @@
   gap: var(--space-4);
   box-shadow: var(--shadow-md);
   border-radius: var(--radius-lg);
+}
+
+body[data-page="list-builder"] .help-widget {
+  bottom: 6.5rem;
+}
+
+@media (max-width: 639px) {
+  .list-summary-bar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-3);
+    padding: var(--space-3);
+  }
+
+  .list-summary-bar .btn {
+    width: 100%;
+  }
+
+  body[data-page="list-builder"] .help-widget {
+    bottom: 9.5rem;
+    right: var(--space-3);
+  }
 }
 
 /* Legal */
